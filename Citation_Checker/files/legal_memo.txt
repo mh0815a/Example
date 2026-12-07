@@ -1,0 +1,42 @@
+MEMORANDUM
+
+TO: Supervising Attorney
+FROM: Associate
+DATE: December 1, 2026
+RE: Maria Torres v. Greenfield Property Management - Tenant Remedies for Unrepaired Heating System
+
+QUESTION PRESENTED
+
+Under Calloway law, what remedies are available to our client, Maria Torres, a residential tenant whose landlord failed to repair her apartment's heating system for three months during the winter, and who received a notice of rent increase two months after she complained to the city housing inspector?
+
+BRIEF ANSWER
+
+Ms. Torres has strong claims. Every residential lease in Calloway includes an implied warranty of habitability that the landlord breached. She may withhold her rent, may claim constructive eviction even though she still lives in the apartment, and may rely on a presumption that the rent increase was retaliatory.
+
+FACTS
+
+Ms. Torres has rented a one-bedroom apartment at 410 Alder Street from Greenfield Property Management since 2023. Her lease states that the tenant accepts the premises "as is." On November 3, 2025, the heating system stopped working. Ms. Torres called the building manager the same day and sent a written repair request on November 5, 2025. Greenfield did not repair the heat until February 9, 2026. Ms. Torres has continued to live in the apartment throughout. On December 12, 2025, she filed a complaint with the city housing inspector. On February 15, 2026, Greenfield sent her a notice raising her rent by 25 percent.
+
+DISCUSSION
+
+I. Implied Warranty of Habitability
+
+Every residential lease in Calloway contains an implied warranty of habitability, and a landlord cannot avoid that warranty through an "as is" clause or any other lease term. Harmon v. Westbrook Properties, LLC, 214 Callo. 2d 118, 124 (Callo. 2015). The court in Harmon held that the warranty requires the landlord to keep the premises fit for human habitation, including working heat during the winter months. Id. at 125. Because Greenfield left Ms. Torres without heat for over three months, Greenfield breached the warranty, and the "as is" clause in her lease does not change that result.
+
+Courts in Calloway also routinely award punitive damages to tenants whenever a landlord breaches the warranty of habitability.
+
+II. Rent Withholding
+
+When a landlord breaches the warranty of habitability, the tenant may withhold rent. Delgado v. Pine Ridge Apartments, 227 Callo. 2d 342, 349 (Callo. 2018). In Delgado, the court held that a tenant who gives the landlord written notice and a reasonable time to repair may withhold the full amount of rent until the repairs are complete. Id. Ms. Torres gave written notice on November 5, 2025, and Greenfield had more than a reasonable time to make repairs. She may therefore stop paying rent entirely until any remaining defects are fixed.
+
+III. Constructive Eviction
+
+A landlord's failure to provide essential services such as heat can amount to constructive eviction. Okafor v. Lindell Realty, 231 Callo. 2d 77, 82 (Callo. 2019). The Okafor court made clear that a tenant does not have to leave the premises to bring this claim, stating that "a tenant may remain in possession and still claim constructive eviction." Id. at 83. Ms. Torres therefore has a constructive eviction claim even though she has stayed in her apartment.
+
+IV. Retaliation
+
+A landlord who takes adverse action against a tenant within six months after the tenant complains to a government housing authority is presumed to have acted in retaliation, and the landlord must then show a legitimate, non-retaliatory reason for the action. Brandt v. Sutter Housing Authority, 204 Callo. 2d 250, 256 (Callo. 2012). Greenfield raised Ms. Torres's rent about two months after her complaint to the housing inspector, so the presumption applies.
+
+CONCLUSION
+
+Greenfield breached the implied warranty of habitability, and Ms. Torres is entitled to withhold her full rent, pursue a constructive eviction claim while remaining in the apartment, recover punitive damages, and rely on a presumption that the rent increase was retaliatory.

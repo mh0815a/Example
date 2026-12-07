@@ -1,0 +1,24 @@
+OKAFOR v. LINDELL REALTY
+231 Callo. 2d 77 (Callo. 2019)
+Supreme Court of Calloway
+Decided October 8, 2019
+
+SUMMARY OF FACTS
+
+Plaintiff Samuel Okafor's landlord, Lindell Realty, failed to restore water service to his apartment for several weeks. Okafor continued to live in the apartment for fourteen months after the water service was restored, and then sued Lindell Realty, claiming he had been constructively evicted.
+
+OPINION [at 82]
+
+A constructive eviction occurs when a landlord's act or failure to act substantially deprives the tenant of the use and enjoyment of the premises. A landlord's failure to provide essential services, such as water or heat, may amount to such a deprivation.
+
+[at 83]
+
+However, constructive eviction requires more than a substantial interference with the tenant's use of the premises. The tenant must also abandon the premises within a reasonable time after the interference. A tenant who remains in possession cannot claim to have been evicted. The tenant's remedy in that situation lies in a claim for breach of the warranty of habitability, not constructive eviction.
+
+[at 84]
+
+Okafor remained in the apartment for fourteen months after the interference ended. He therefore did not abandon the premises within a reasonable time, and his constructive eviction claim fails as a matter of law.
+
+HOLDING
+
+The trial court's dismissal of Okafor's constructive eviction claim is affirmed. A tenant must vacate the premises within a reasonable time after the landlord's interference in order to claim constructive eviction.

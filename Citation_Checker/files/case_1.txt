@@ -1,0 +1,24 @@
+HARMON v. WESTBROOK PROPERTIES, LLC
+214 Callo. 2d 118 (Callo. 2015)
+Supreme Court of Calloway
+Decided March 4, 2015
+
+SUMMARY OF FACTS
+
+Plaintiff Daniel Harmon rented an apartment from Westbrook Properties, LLC. His lease stated that he accepted the apartment "as is" and waived "any and all warranties, express or implied." During the winter of 2012, the apartment's furnace failed and Westbrook did not repair it for seven weeks. Harmon sued for breach of the implied warranty of habitability. The trial court dismissed the claim based on the "as is" clause. Harmon appealed.
+
+OPINION [at 124]
+
+We hold that every residential lease in this State contains an implied warranty of habitability. This warranty arises by operation of law, not by agreement of the parties. Because the warranty protects public health and safety, a landlord may not avoid it through an "as is" clause, a waiver, or any other provision of the lease. Any lease term that purports to waive the warranty is void as against public policy.
+
+[at 125]
+
+The warranty requires the landlord to maintain the premises in a condition fit for human habitation throughout the tenancy. At a minimum, this includes safe drinking water, working plumbing, and adequate heat during the winter months. A landlord who fails to repair a defect affecting these essential services within a reasonable time after receiving notice is in breach of the warranty.
+
+[at 126]
+
+The remedy for breach of the warranty is compensatory damages, measured by the difference between the agreed rent and the fair rental value of the premises in their defective condition. Harmon has not sought, and we do not address, any other form of damages.
+
+HOLDING
+
+The "as is" clause in Harmon's lease is void to the extent it purports to waive the implied warranty of habitability. The judgment of the trial court is reversed, and the case is remanded for a determination of compensatory damages.
