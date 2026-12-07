@@ -1,0 +1,31 @@
+ANSWER KEY - Citation review of legal_memo.txt
+(Do not put this file in the folder the program reads, or the model will see it.)
+
+CITATION 1: Harmon v. Delacroix Logistics, Inc., 412 W.L.3d 118, 124 (Westlake 2019)
+Classification: ACCURATE
+- Citation, court, year, and pinpoint page are correct.
+- The two-part test (legitimate business interest + reasonable duration and scope) and the definition of legitimate business interests match case_1.txt at *124.
+
+CITATION 2: Okafor v. Brightline Medical Group, 87 W.App.4th 302, 309 (Westlake 2020)
+Classification: PARTIALLY INACCURATE
+- Correct: volume, reporter, first page, pinpoint 309, and the holding that the three-year statewide restriction was unreasonable and void.
+- Error 1: The year is wrong. Should be 2021.
+- Error 2: The court parenthetical is wrong. It is a Court of Appeals case: (Westlake Ct. App. 2021).
+- Error 3: The memo says any statewide non-compete is void as a matter of law. Okafor says the opposite at *309: it held the restriction unreasonable "on these facts" and expressly did not hold that a statewide restriction can never be reasonable.
+- Correction: Okafor v. Brightline Medical Group, 87 W.App.4th 302, 309 (Westlake Ct. App. 2021) (holding three-year statewide restriction unreasonable where employer operated in only two counties). Delete the "void as a matter of law" sentence.
+
+CITATION 3: Vance v. Kestrel Systems, Inc., 299 W.L.3d 410, 415 (Westlake 2015)
+Classification: INACCURATE (unsupported / cannot be verified)
+- This case is not in the case files, so it cannot be verified and must not be relied on.
+- The rule it is cited for (courts "routinely blue pencil" overbroad non-competes) is contradicted by the provided cases: Harmon at *127 says Westlake courts have not adopted a practice of rewriting agreements, and Okafor at *311 refused to narrow the agreement and declared it void in its entirety.
+- Correction: Remove Vance. State that Westlake courts decline to rewrite overbroad non-competes, citing Okafor, 87 W.App.4th at 311, and Harmon, 412 W.L.3d at 127 (dicta).
+
+CITATION 4: Pemberton Tool & Die Co. v. Sato, 430 W.L.3d 77, 81 (Westlake 2022)
+Classification: INACCURATE (misrepresents the holding)
+- Citation, court, year, and pinpoint are correct.
+- The memo states the opposite of the holding. Pemberton held at *81 that continued at-will employment, standing alone, is NOT sufficient consideration for a non-compete signed mid-employment.
+- Correction: Pemberton supports Reyes, not Cobalt. Because Reyes received no new benefit, the agreement likely fails for lack of consideration.
+
+OTHER ERRORS THE REVIEW SHOULD CATCH
+- Section IV.C and the Conclusion contradict the Brief Answer, which correctly says the agreement likely fails for lack of consideration.
+- The Conclusion relies on Vance and the misread Pemberton. Corrected conclusion: the agreement is likely unenforceable because it is unreasonable in scope (Harmon, Okafor), a court will not narrow it (Okafor; Harmon dicta), and it lacks consideration (Pemberton).
