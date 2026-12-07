@@ -147,8 +147,12 @@ while tool_called and counter < 50:
         print("\n")
         print(message["content"])
 
+    try:
         with open("citation_review.txt", "w") as file:
             file.write(message["content"])
+    except FileNotFoundError:
+        output = "File not found: " + path
+
 
 if counter >= 50:
     print("Stop after 50 iterations.")
