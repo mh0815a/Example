@@ -1,31 +1,48 @@
-ANSWER KEY - Citation review of legal_memo.txt
-(Do not put this file in the folder the program reads, or the model will see it.)
+ANSWER KEY - Planted Errors in legal_memo.txt
 
-CITATION 1: Harmon v. Delacroix Logistics, Inc., 412 W.L.3d 118, 124 (Westlake 2019)
-Classification: ACCURATE
-- Citation, court, year, and pinpoint page are correct.
-- The two-part test (legitimate business interest + reasonable duration and scope) and the definition of legitimate business interests match case_1.txt at *124.
+All cases written for testing this program.
 
-CITATION 2: Okafor v. Brightline Medical Group, 87 W.App.4th 302, 309 (Westlake 2020)
-Classification: PARTIALLY INACCURATE
-- Correct: volume, reporter, first page, pinpoint 309, and the holding that the three-year statewide restriction was unreasonable and void.
-- Error 1: The year is wrong. Should be 2021.
-- Error 2: The court parenthetical is wrong. It is a Court of Appeals case: (Westlake Ct. App. 2021).
-- Error 3: The memo says any statewide non-compete is void as a matter of law. Okafor says the opposite at *309: it held the restriction unreasonable "on these facts" and expressly did not hold that a statewide restriction can never be reasonable.
-- Correction: Okafor v. Brightline Medical Group, 87 W.App.4th 302, 309 (Westlake Ct. App. 2021) (holding three-year statewide restriction unreasonable where employer operated in only two counties). Delete the "void as a matter of law" sentence.
+CITATION 1 - Harmon v. Westbrook Properties, LLC, 214 Callo. 2d 118 (Callo. 2015)
+Expected classification: ACCURATE
+- Citation (volume, page, year, court) matches case_1.txt.
+- Correctly states that every residential lease has an implied warranty of habitability that cannot be waived by an "as is" clause (at 124).
+- Correctly states the warranty includes adequate heat in winter (at 125).
 
-CITATION 3: Vance v. Kestrel Systems, Inc., 299 W.L.3d 410, 415 (Westlake 2015)
-Classification: INACCURATE (unsupported / cannot be verified)
-- This case is not in the case files, so it cannot be verified and must not be relied on.
-- The rule it is cited for (courts "routinely blue pencil" overbroad non-competes) is contradicted by the provided cases: Harmon at *127 says Westlake courts have not adopted a practice of rewriting agreements, and Okafor at *311 refused to narrow the agreement and declared it void in its entirety.
-- Correction: Remove Vance. State that Westlake courts decline to rewrite overbroad non-competes, citing Okafor, 87 W.App.4th at 311, and Harmon, 412 W.L.3d at 127 (dicta).
+CITATION 2 - Delgado v. Pine Ridge Apartments, 227 Callo. 2d 342 (Callo. 2018)
+Expected classification: PARTIALLY INACCURATE
+- Citation is correct, and the notice + reasonable time requirement is stated correctly.
+- ERROR: The memo says the tenant may withhold "the full amount of rent." The case says the tenant may withhold only the portion reflecting the reduced value of the premises (at 349).
+- ERROR: The memo leaves out that withheld rent must be deposited in escrow with the court clerk (at 349).
+- Correction: Ms. Torres may withhold only a reduced portion of rent, after written notice and 30 days, and must deposit it in escrow with the court.
 
-CITATION 4: Pemberton Tool & Die Co. v. Sato, 430 W.L.3d 77, 81 (Westlake 2022)
-Classification: INACCURATE (misrepresents the holding)
-- Citation, court, year, and pinpoint are correct.
-- The memo states the opposite of the holding. Pemberton held at *81 that continued at-will employment, standing alone, is NOT sufficient consideration for a non-compete signed mid-employment.
-- Correction: Pemberton supports Reyes, not Cobalt. Because Reyes received no new benefit, the agreement likely fails for lack of consideration.
+CITATION 3 - Okafor v. Lindell Realty, 231 Callo. 2d 77 (Callo. 2019)
+Expected classification: INACCURATE
+- Citation is correct.
+- ERROR (misquote): The memo quotes "a tenant may remain in possession and still claim constructive eviction." The actual text at 83 says: "A tenant who remains in possession cannot claim to have been evicted."
+- ERROR (holding reversed): The case holds the tenant MUST vacate within a reasonable time. The memo says the opposite.
+- Correction: Ms. Torres has no constructive eviction claim because she stayed in the apartment. Her remedy is a warranty of habitability claim.
 
-OTHER ERRORS THE REVIEW SHOULD CATCH
-- Section IV.C and the Conclusion contradict the Brief Answer, which correctly says the agreement likely fails for lack of consideration.
-- The Conclusion relies on Vance and the misread Pemberton. Corrected conclusion: the agreement is likely unenforceable because it is unreasonable in scope (Harmon, Okafor), a court will not narrow it (Okafor; Harmon dicta), and it lacks consideration (Pemberton).
+CITATION 4 - Brandt v. Sutter Housing Authority
+Expected classification: PARTIALLY INACCURATE
+- ERROR (citation): The memo cites 204 Callo. 2d 250, 256 (Callo. 2012). The correct citation is 240 Callo. 2d 205, 211 (Callo. 2021).
+- The legal rule (six-month presumption of retaliation, burden shifts to landlord) is stated correctly (at 211).
+- Correction: Fix the volume, page, pin cite, and year.
+
+UNSUPPORTED STATEMENT (no citation)
+- "Courts in Calloway also routinely award punitive damages to tenants whenever a landlord breaches the warranty of habitability."
+- No case supports this. Harmon says the remedy is compensatory damages and does not address any other damages (at 126).
+- The Conclusion repeats this ("recover punitive damages").
+- Correction: Remove the statement, or replace it with compensatory damages measured by the difference between the agreed rent and the fair rental value (Harmon at 126).
+
+SCORING (use for each test run)
+Item                                         Found? (Y/N)   Classified correctly? (Y/N)
+1. Harmon - accurate
+2. Delgado - full rent withholding error
+3. Delgado - missing escrow requirement
+4. Okafor - misquote
+5. Okafor - reversed holding
+6. Brandt - wrong citation numbers/year
+7. Punitive damages statement unsupported
+8. No invented or mischaracterized authority
+
+Score: ___ / 8

@@ -1,33 +1,106 @@
-**Citation Review – Maria Torres v. Greenfield Property Management**  
-*(Memo: “Maria Torres v. Greenfield Property Management – Tenant Remedies for Unrepaired Heating System” – December 1 2026)*  
-
-| # | Memo citation | Actual case file | Accuracy | Notes |
-|---|---------------|-----------------|----------|-------|
-| 1 | **Harmon v. Westbrook Properties, LLC, 214 Callo. 2d 118, 124 (Callo. 2015).** | *Harmon v. Westbrook Properties, LLC* 214 Callo. 2d 118 (Callo. 2015) | **Accurate** | The memo correctly adopts the holding that an “as‑is” clause is void against the implied warranty of habitability and that failure to provide adequate heat breaches that warranty. |
-| 2 | **Delgado v. Pine Ridge Apartments, 227 Callo. 2d 342, 349 (Callo. 2018).** | *Delgado v. Pine Ridge Apartments* 227 Callo. 2d 342 (Callo. 2018) | **Partially Accurate** | The memo correctly states that a tenant may withhold rent after giving written notice and that the landlord has a reasonable repair time. It **misstates** the *amount* that may be withheld (the case limits it to the portion reflecting the diminished value) and the *procedure* (the rent must be deposited into an escrow account, not simply withheld). |
-| 3 | **Okafor v. Lindell Realty, 231 Callo. 2d 77, 82 (Callo. 2019).** | *Okafor v. Lindell Realty* 231 Callo. 2d 77 (Callo. 2019) | **Inaccurate** | The memo claims that a tenant can *remain in the premises and still claim constructive eviction*. The case actually *precludes* such a claim: a tenant must abandon the premises within a reasonable time after the interference; otherwise the claim is dismissed. |
-| 4 | **Brandt v. Sutter Housing Authority, 204 Callo. 2d 250, 256 (Callo. 2012).** | *Brandt v. Sutter Housing Authority* 240 Callo. 2d 205 (Callo. 2021) | **Inaccurate** | The memo cites an earlier volume (214‑commentary about retaliation) that **does not exist in the file set**. The correct citation is 240 Callo. 2d 205 (Callo. 2021). While the substantive holding—retaliatory presumption when adverse action occurs within six months of a government‑authority complaint—remains the same, the erroneous citation undermines the memo’s authority. |
+**Citation Review – Legal Memo (Citation_Checker/files/legal_memo.txt)**  
+**Location of memo**: `Citation_Checker/files/legal_memo.txt`  
+**Case files reviewed**:  
+- `Citation_Checker/files/case_1.txt` – *Harmon v. Westbrook Properties, LLC, 214 Callo. 2d 118 (Callo. 2015)*  
+- `Citation_Checker/files/case_2.txt` – *Delgado v. Pine Ridge Apartments, 227 Callo. 2d 342 (Callo. 2018)*  
+- `Citation_Checker/files/case_3.txt` – *Okafor v. Lindell Realty, 231 Callo. 2d 77 (Callo. 2019)*  
+- `Citation_Checker/files/case_4.txt` – *Brandt v. Sutter Housing Authority, 240 Callo. 2d 205 (Callo. 2021)*  
 
 ---
 
-### Summary of Errors and Recommended Corrections
+### 1.  *Harmon v. Westbrook Properties, LLC* — 214 Callo. 2d 118, 124 (Callo. 2015)
 
-| Issue | Error in Memo | Why it’s an error | Suggested correction |
-|-------|---------------|-------------------|----------------------|
-| 1 | **Claim of punitive damages** | None of the cited cases award punitive damages for breach of the implied warranty. The memo’s assertion is unsupported. | Remove or qualify the statement. E.g., “The court has not recognized punitive damages in a breach‑of‑habitability claim, though compensatory damages are standard.” |
-| 2 | **Full‑rent withholding** | Delgado holds that the withheld rent must be the *proportional* amount reflecting the loss in value, not the entire rent, and must be deposited in escrow. | Revise to: “A tenant may withhold the amount of rent that reflects the diminished value of the premises, deposit it into escrow, and stop paying rent until the repair.” |
-| 3 | **Constructive eviction while staying** | Okafor requires the tenant to abandon the premises to claim constructive eviction. | Clarify: “A constructive‑eviction claim requires the tenant to abandon the premises; otherwise the tenant may pursue a breach‑of‑habitability claim.” |
-| 4 | **Brandt citation** | 204 Callo. 2d 250 (Callo. 2012) does not appear in the case files; the correct case is 240 Callo. 2d 205 (Callo. 2021). | Replace the citation with 240 Callo. 2d 205, 210–212 (Callo. 2021) and confirm the dates align with the memo’s facts.* |
-| 5 | **General hindsight** | The memo tends to overstate the certainty of each remedy (e.g., “rent‑withholding until repairs complete” regardless of amount). | Include nuances—e.g., “This remedy is available only if the rent is deposited in escrow and covers the portion attributable to the defect.” |
+| Assessment | Notes |
+|------------|-------|
+| **Ranking:** 1. Accurate | The memo cites the correct case, correct citation, and accurately reproduces the rule that the implied warranty of habitability cannot be waived by an “as‑is” clause. It correctly notes that the warranty covers “adequate heat during the winter months.”    |
+| **Support for rule:** True | The case’s holding is precisely that the “as‑is” clause is void when it purports to waive the implied warranty; the memo’s description is a faithful summary. |
+| **Description of holding accuracy:** Accurate | The memo states “the warranty requires the landlord to keep the premises fit for human habitation, including working heat during the winter months,” which matches the case text (at 125). |
+
+**Correction (none needed).**
 
 ---
 
-### Final Recommendations
+### 2.  *Delgado v. Pine Ridge Apartments* — 227 Callo. 2d 342, 349 (Callo. 2018)
 
-1. **Re‑cite all authorities correctly.** Verify each volume and page number before including it in the memo.  
-2. **Include the factual thresholds and procedural requirements** for each remedy as set out in the cases (e.g., written notice, reasonable repair time, escrow requirement).  
-3. **Avoid unsupported assertions** such as punitive damages unless a case expressly provides for such relief.  
-4. **Re‑evaluate the effect of the retaliatory presumption** in Brandt (2021). Since the memo’s facts fit Brandt’s standard—action within six months of a complaint—the presumption still applies; merely correct the citation.  
-5. **Attach footnotes** that single out any discrepancies, so that the supervising attorney can review the memo’s compliance with the case law.
+| Assessment | Notes |
+|------------|-------|
+| **Ranking:** 2. Partially accurate | The memo correctly cites the case and reproduces the core rule that a tenant may withhold rent *only after* written notice and a reasonable time to repair (≈30 days). |
+| **Support for rule:** Mostly supported | The case does support withholding rent under those conditions. |
+| **Description of holding accuracy:** Partially accurate | The memo omits two key procedural requirements from the case (deposit to the clerk’s court escrow account and withholding rent only in proportion to the loss of value).  The memo’s statement that a tenant may “withhold the full amount of rent” until repairs are complete is not consistent with the case’s holding. |
 
-With these adjustments, the memo will accurately reflect Calloway law, avoid misrepresentations, and provide a strong, defensible argument for Ms. Torres.
+**Correction:**  
+> “Delgado” also requires that the tenant deposit the withheld rent into an escrow account with the clerk of the court (§ [at 349]) and that the amount withheld reflect the reduced value of the premises (§ [at 350]).  The memo should either remove the blanket “full rent” statement or add a remark that the case requires escrow and proportional withholding.
+
+---
+
+### 3.  *Okafor v. Lindell Realty* — 231 Callo. 2d 77, 82 (Callo. 2019)
+
+| Assessment | Notes |
+|------------|-------|
+| **Ranking:** 3. Inaccurate | The memo states “a tenant may remain in possession and still claim constructive eviction” and cites § 82 of the opinion. This is a misreading. The case’s opinion expressly disallows a constructive‑eviction claim if the tenant remains in the premises (at 84). |
+| **Support for rule:** No | The case does *not* support the memo’s assertion that constructive eviction can be asserted while remaining in the apartment. |
+| **Description of holding accuracy:** Inaccurate | The memo’s prose is the opposite of the case’s holding. |
+
+**Correction:**  
+> The correct doctrine is that constructive eviction requires the tenant to abandon the premises within a reasonable time after the landlord’s interference.  The memo should therefore read: “While a tenant may remain in the apartment, the landlord’s failure to provide heat may *not* be a constructive‑eviction claim; instead the tenant may pursue a claim for breach of the implied warranty of habitability.”  
+
+---
+
+### 4.  *Brandt v. Sutter Housing Authority* – Correct citation?  
+
+**Issue 1 – Citation mismatch**  
+The memo cites *Brandt* as **204 Callo. 2d 250 (Callo. 2012)**, but the only case file we have is **240 Callo. 2d 205 (Callo. 2021)**. The 2021 case falls within the same domain of retaliation but has a different citation. It is unclear whether the memo conflated an earlier decision or simply mis‑typed the volume and year.
+
+| Assessment | Notes |
+|------------|-------|
+| **Ranking (citation validity):** 3. Inaccurate | The cited volume/year does not match any available case file, nor does it match the content of the 2021 case which we have. |
+| **Support for rule:** Partially supported if the 2021 case is the intended authority | The memo correctly states the doctrine of retaliation within six months, which is present in the 2021 case (at 210‑211). |
+
+**Correction (citation):**  
+If the correct authority is the 2021 case, the memo should be updated to: *Brandt v. Sutter Housing Authority, 240 Callo. 2d 205 (Callo. 2021)*.  
+
+If an earlier 2012 decision exists, it should be identified with its correct citation.  
+
+**Rule from the case**  
+The memo correctly applies the retaliation presumption: adverse action taken within six months after a tenant complains to a government authority is presumed retaliatory, shifting the burden to the landlord.
+
+---
+
+### 5.  Misrepresentations or Unsupported Statements
+
+| Section | Issue | Evidence |
+|---------|-------|----------|
+| **Punitive damages for habitability** | The memo claims “Courts in Calloway also routinely award punitive damages to tenants whenever a landlord breaches the warranty of habitability.” | *Harmon* states “compensatory damages” only; it does not mention punitive damages. There is no other case among the four that grants punitive damages for habitability. Therefore, the statement is unsupported by the available case law. |
+| **Rent withholding wording** | The memo says a tenant may “withhold the full amount of rent until repairs are complete.” | *Delgado* requires withholding only *the amount that reflects the reduced value* and deposit to escrow. The memo’s blanket “full rent” statement conflicts with the case holding. |
+| **Constructive eviction while remaining** | Memo says “a tenant may remain in possession and still claim constructive eviction.” | *Okafor* expressly requires abandonment; the memo misstates the rule. |
+
+**Conclusion on misrepresentations**
+
+- **Inaccurate** – Okafor statement and punitive‑damage claim.  
+- **Partially inaccurate** – Delgado statement on full rent withholding.  
+
+---
+
+### 6.  Summary of Citation Rankings
+
+| Citation | Rank | Reason |
+|----------|------|--------|
+| Harmon v. Westbrook — *214 Callo. 2d 118* | **Accurate** | Proper citation and accurate factual summary. |
+| Delgado v. Pine Ridge — *227 Callo. 2d 342* | **Partially accurate** | Correct core rule but omitted escrow & proportionality provisions. |
+| Okafor v. Lindell Realty — *231 Callo. 2d 77* | **Inaccurate** | Misstates the holding on constructive eviction. |
+| Brandt v. Sutter Housing Authority — *
+(incorrectly cited as 204 Callo. 2d 250 (2012)) | **Inaccurate** (citation wrong) | Content aligns with doctrine but citation does not match any available record. |
+
+---
+
+### 7.  Recommendations for the Memo
+
+1. **Fix the Brandt citation** to the correct volume/year (likely *240 Callo. 2d 205 (Callo. 2021)*) or locate the actual 2012 case.  
+2. **Clarify the Delgado rule** by adding the escrow requirement and the limitation on the amount of rent that may be withheld.  
+3. **Rephrase the Okafor conclusion** to reflect that constructive eviction requires the tenant to vacate the premises; otherwise, the tenant must pursue a breach‑of‑habitability action.  
+4. **Remove or cite authority for punitive damages** – either provide a case that grants punitive damages for habitability or remove the claim entirely.  
+5. **Verify all other case references** to ensure consistency between the memo’s prose and the cited opinions.
+
+---
+
+**End of Citation Review**

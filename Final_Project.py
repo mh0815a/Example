@@ -73,7 +73,7 @@ messages = [
         Read the memo file. 
         Read the case files.
         Compare every case citation in the legal memo againts the actual law in the case files.
-
+        
         Check if:
         1. The case citations are accurate. 
         2. The cases support the legal rules stated in the memo. 
@@ -151,6 +151,6 @@ while tool_called and counter < 50:
             file.write(message["content"])
 
 if counter >= 50:
-    print("Stopped after 50 iterations.")
+    print("Stop after 50 iterations.")
 
 
