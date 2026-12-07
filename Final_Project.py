@@ -155,6 +155,6 @@ while tool_called and counter < 50:
 
 
 if counter >= 50:
-    print("Stop after 50 iterations.")
+    print("Stopped after 50 iterations.")
 
 
